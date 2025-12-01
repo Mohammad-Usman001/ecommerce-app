@@ -1,61 +1,153 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Laravel E-Commerce Application
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A full–featured E-Commerce Web Application built using Laravel, with a complete User Panel and Admin Panel powered by Spatie Laravel Permissions for Role-Based Access Control (RBAC).
+This application includes user registration, authentication, database-driven cart system, checkout functionality, category-wise product management, order management, and a powerful admin dashboard.
 
-## About Laravel
+Features
+ User Features
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+User Registration & Login
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Secure Authentication using Laravel authentication
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Product browsing with category-wise filtering
 
-## Learning Laravel
+Add items to Cart (stored in Database, not session)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Update and remove cart items
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Checkout with order creation
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+View order history and order details
 
-## Laravel Sponsors
+Admin Panel (with Spatie RBAC)
+ Super Admin
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Full access to all modules
 
-### Premium Partners
+Manage:
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Categories
 
-## Contributing
+Products
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Orders
 
-## Code of Conduct
+Users
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Roles & Permissions
 
-## Security Vulnerabilities
+ Other Admin Roles
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Restricted access based on assigned permissions
 
-## License
+Manage products
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Manage categories
+
+View and update orders
+
+Dashboard access based on role capabilities
+
+ Admin Dashboard
+
+Overview of:
+
+Total Orders
+
+Products
+
+Categories
+
+Registered Users
+
+Quick stats and order summaries
+
+Product and sales insights
+
+ Technologies Used
+Backend Framework
+
+Laravel (PHP)
+
+Packages
+
+Spatie Laravel Permission (Role & Permission management)
+
+Laravel Breeze 
+
+Database
+
+MySQL
+
+Frontend
+
+Blade Templates
+
+Bootstrap 
+
+Project Structure
+app/
+ ├── Http/
+ ├── Models/
+ ├── Policies/
+ ├── Middleware/
+ └── ...
+database/
+resources/
+routes/
+public/
+
+Key Modules
+User Module
+
+Authentication
+
+Product browsing
+
+Cart (DB Stored)
+
+Checkout
+
+Orders Management
+
+Product Module
+
+CRUD for products
+
+Category-based sorting
+
+Order Module
+
+Checkout logic
+
+Admin order viewing
+
+Order status updates
+
+Role & Permission Module (Spatie)
+
+Create roles
+
+Assign permissions
+
+Protect routes and admin sections
+
+🛡 Security
+
+Laravel CSRF Protection
+
+Hashed user passwords
+
+RBAC with Spatie Permissions
+
+Route middleware authorization
+
+Screenshots
+<img width="1920" height="916" alt="User Dashboard" src="https://github.com/user-attachments/assets/a5331e3d-5fa1-48e0-a97d-0671130cd583" />
+
+
+<img width="1920" height="909" alt="checkout page" src="https://github.com/user-attachments/assets/3d6d91fb-cf22-4d44-997c-b95ab430d499" />
+
+
+<img width="1920" height="911" alt="Admin Dashboard" src="https://github.com/user-attachments/assets/a6cd73cc-dc9c-4ecf-9d92-349cc4bbd3b7" />
